@@ -1,0 +1,7 @@
+control,credential,programs,median_debt,median_earn1,median_debt_years,pass8_rate
+Public,Bachelor's,3253,20130.0,65930.0,0.32,0.92
+"Private, nonprofit",Bachelor's,1171,23250.0,60093.0,0.38,0.758
+"Private, for-profit",Bachelor's,175,36885.0,65515.0,0.601,0.463
+"Private, for-profit",Master's,59,46137.0,86636.0,0.517,0.949
+Public,Master's,295,30750.0,95385.0,0.331,0.864
+"Private, nonprofit",Master's,233,43527.0,94361.0,0.469,0.631

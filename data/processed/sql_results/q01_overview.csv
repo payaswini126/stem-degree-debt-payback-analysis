@@ -1,0 +1,5 @@
+group_name,credential,programs,completers,median_debt,median_earn1,median_earn4,median_debt_years,pass8_rate
+Non-STEM comparison,Bachelor's,7712,672131.0,20875.0,45117.5,59857.0,0.459,0.734
+STEM,Bachelor's,4599,353250.0,20824.0,65043.0,83453.0,0.339,0.861
+Non-STEM comparison,Master's,1943,208364.0,37922.0,72169.0,85964.0,0.486,0.583
+STEM,Master's,587,74161.0,37500.0,94361.0,112021.0,0.398,0.78

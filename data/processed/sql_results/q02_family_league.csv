@@ -1,0 +1,23 @@
+family,credential,programs,median_debt,median_earn1,median_earn4,median_debt_years,median_pay_share,pass8_rate
+Data Science & Analytics,Bachelor's,20,20875.0,75455.5,137218.0,0.276,0.0377,1.0
+Engineering,Bachelor's,1483,21500.0,76705.0,93790.0,0.28,0.0382,0.993
+Math & Statistics,Bachelor's,251,18828.0,58620.0,77336.0,0.312,0.0425,1.0
+Engineering Technology,Bachelor's,263,22436.0,71108.0,83336.0,0.315,0.043,0.935
+Computer Science & IT,Bachelor's,1052,21513.0,67893.5,90089.0,0.316,0.043,0.9
+Business (comparison),Bachelor's,3495,21038.0,55072.0,69635.0,0.381,0.052,0.914
+Physical Sciences,Bachelor's,263,19575.0,48360.0,67544.0,0.404,0.055,0.932
+Social Sciences (comparison),Bachelor's,1458,19500.0,43563.5,59895.0,0.442,0.0603,0.818
+Biological Sciences,Bachelor's,1267,20500.0,37729.0,58804.0,0.547,0.0745,0.616
+English (comparison),Bachelor's,480,20047.0,36035.0,48948.0,0.549,0.0748,0.585
+Psychology (comparison),Bachelor's,1072,21377.5,37593.0,50436.0,0.573,0.0782,0.536
+Arts (comparison),Bachelor's,1207,22220.0,32677.0,43617.0,0.658,0.0897,0.345
+Engineering,Master's,131,31167.0,104018.0,122820.0,0.282,0.0411,0.947
+Math & Statistics,Master's,37,31500.0,99597.0,132383.0,0.302,0.0442,0.865
+Engineering Technology,Master's,28,30192.5,95524.0,102712.0,0.318,0.0464,0.893
+Computer Science & IT,Master's,236,39296.5,98320.0,118518.5,0.382,0.0558,0.928
+Business (comparison),Master's,1351,34643.0,78282.0,95962.5,0.42,0.0614,0.754
+Social Sciences (comparison),Master's,88,37452.5,68612.5,87165.0,0.554,0.0809,0.489
+Biological Sciences,Master's,137,41000.0,54966.0,81527.0,0.765,0.1117,0.314
+English (comparison),Master's,50,41000.0,47445.0,57116.0,0.811,0.1185,0.14
+Psychology (comparison),Master's,328,44431.5,55646.0,65578.0,0.822,0.1202,0.168
+Arts (comparison),Master's,126,41000.0,40612.0,50895.0,1.269,0.1853,0.071

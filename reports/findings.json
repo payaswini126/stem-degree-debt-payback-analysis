@@ -1,0 +1,128 @@
+{
+  "programs_in_file": 223587,
+  "programs_in_scope": 57739,
+  "programs_with_debt_and_earnings": 14841,
+  "stem_programs": 5186,
+  "stem_bachelors": 4599,
+  "stem_masters": 587,
+  "overview": [
+    {
+      "group_name": "Non-STEM comparison",
+      "credential": "Bachelor's",
+      "programs": 7712,
+      "completers": 672131.0,
+      "median_debt": 20875.0,
+      "median_earn1": 45117.5,
+      "median_earn4": 59857.0,
+      "median_debt_years": 0.459,
+      "pass8_rate": 0.734
+    },
+    {
+      "group_name": "STEM",
+      "credential": "Bachelor's",
+      "programs": 4599,
+      "completers": 353250.0,
+      "median_debt": 20824.0,
+      "median_earn1": 65043.0,
+      "median_earn4": 83453.0,
+      "median_debt_years": 0.339,
+      "pass8_rate": 0.861
+    },
+    {
+      "group_name": "Non-STEM comparison",
+      "credential": "Master's",
+      "programs": 1943,
+      "completers": 208364.0,
+      "median_debt": 37922.0,
+      "median_earn1": 72169.0,
+      "median_earn4": 85964.0,
+      "median_debt_years": 0.486,
+      "pass8_rate": 0.583
+    },
+    {
+      "group_name": "STEM",
+      "credential": "Master's",
+      "programs": 587,
+      "completers": 74161.0,
+      "median_debt": 37500.0,
+      "median_earn1": 94361.0,
+      "median_earn4": 112021.0,
+      "median_debt_years": 0.398,
+      "pass8_rate": 0.78
+    }
+  ],
+  "cs_masters_pass8": 0.928,
+  "bio_masters_pass8": 0.314,
+  "cs_masters_median_earn1": 98320.0,
+  "bio_masters_median_earn1": 54966.0,
+  "r2_field_credential_control": 0.5,
+  "r2_plus_school": 0.605,
+  "masters_premium": [
+    {
+      "family": "Math & Statistics",
+      "paired_programs": 10,
+      "median_extra_pay": 37747.0,
+      "median_masters_debt": 25199.0,
+      "years_of_premium_to_cover_debt": 0.74,
+      "share_masters_pays_more": 1.0
+    },
+    {
+      "family": "Engineering",
+      "paired_programs": 83,
+      "median_extra_pay": 19927.0,
+      "median_masters_debt": 30750.0,
+      "years_of_premium_to_cover_debt": 1.42,
+      "share_masters_pays_more": 1.0
+    },
+    {
+      "family": "Computer Science & IT",
+      "paired_programs": 145,
+      "median_extra_pay": 19577.0,
+      "median_masters_debt": 38030.0,
+      "years_of_premium_to_cover_debt": 1.51,
+      "share_masters_pays_more": 0.945
+    },
+    {
+      "family": "Engineering Technology",
+      "paired_programs": 10,
+      "median_extra_pay": 13015.5,
+      "median_masters_debt": 34196.0,
+      "years_of_premium_to_cover_debt": 2.61,
+      "share_masters_pays_more": 1.0
+    },
+    {
+      "family": "Biological Sciences",
+      "paired_programs": 56,
+      "median_extra_pay": 12455.0,
+      "median_masters_debt": 40527.5,
+      "years_of_premium_to_cover_debt": 2.37,
+      "share_masters_pays_more": 0.893
+    }
+  ],
+  "georgia_tech_vs_cmu": [
+    {
+      "school": "Georgia Institute of Technology-Main Campus",
+      "control": "Public",
+      "field": "Computer and Information Sciences, General",
+      "completers": 3014.0,
+      "debt_mdn": 21664.0,
+      "earn1": 166436.0,
+      "earn4": 195622.0,
+      "debt_years": 0.13,
+      "gainful_test": "pass"
+    },
+    {
+      "school": "Carnegie Mellon University",
+      "control": "Private, nonprofit",
+      "field": "Computer and Information Sciences, General",
+      "completers": 825.0,
+      "debt_mdn": 65734.0,
+      "earn1": 139825.0,
+      "earn4": 193154.0,
+      "debt_years": 0.47,
+      "gainful_test": "pass"
+    }
+  ],
+  "usd_inr": 92.7148,
+  "usd_inr_source": "RBI reference rate valid from 10 Dec 2026"
+}
