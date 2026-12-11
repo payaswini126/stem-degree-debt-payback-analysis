@@ -1,0 +1,5 @@
+# robots.txt for https://stem-degree-debt-payback-analysis.vercel.app/
+User-agent: *
+Allow: /
+
+Sitemap: https://stem-degree-debt-payback-analysis.vercel.app/sitemap.xml
