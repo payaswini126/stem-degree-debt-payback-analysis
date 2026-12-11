@@ -1,0 +1,10 @@
+# raw College Scorecard download (34 MB zip / 198 MB csv): rebuild with scripts/00_download.py
+data/raw/*
+!data/raw/.gitkeep
+.vercel/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.log
